@@ -1,17 +1,17 @@
 
 // =================================
-// TRAVELOKA - MAIN JAVASCRIPT
+// TRAVELOKA 
 // =================================
 
 const sections = [
-  ["header", "components/member1/header.html"],
-  ["hero", "components/member1/hero.html"],
-  ["booking", "components/member1/booking.html"],
+    ["header", "components/mquan/header.html"],
+    ["hero", "components/mquan/hero.html"],
+    ["booking", "components/mquan/booking.html"],
 
-  ["promotions", "components/member2/promotions.html"],
-  ["destinations", "components/member2/destinations.html"],
-  ["why-travel", "components/member2/why-travel.html"],
-  ["footer", "components/member2/footer.html"]
+    ["promotions", "components/t.a/promotions.html"],
+    ["destination", "components/t.a/destination.html"],
+    ["whytravel", "components/t.a/whytravel.html"],
+    ["footer", "components/t.a/footer.html"]
 ];
 
 // LOAD HTML COMPONENTS
